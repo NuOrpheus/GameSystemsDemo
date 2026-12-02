@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ee5c67b0827d3842bc447ac3b82966f, type: 3}
   m_Name: Enemy4
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  displayName: Enemy4
+  displayName: MOAB
   prefab: {fileID: 4713701041789463997, guid: dfdef981e47874340aeb15070793a60a, type: 3}
-  maxHealth: 50
-  moveSpeed: 10
-  reward: 10
-  livesDamage: 1
+  maxHealth: 200
+  moveSpeed: 3.5
+  reward: 2
+  livesDamage: 10

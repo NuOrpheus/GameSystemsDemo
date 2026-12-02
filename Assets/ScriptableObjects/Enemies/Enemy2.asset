@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ee5c67b0827d3842bc447ac3b82966f, type: 3}
   m_Name: Enemy2
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  displayName: Enemy2
+  displayName: Fast
   prefab: {fileID: 4713701041789463997, guid: 67b76375589d1444c98a4a008cc07505, type: 3}
-  maxHealth: 300
-  moveSpeed: 2
-  reward: 10
+  maxHealth: 30
+  moveSpeed: 4
+  reward: 2
   livesDamage: 1

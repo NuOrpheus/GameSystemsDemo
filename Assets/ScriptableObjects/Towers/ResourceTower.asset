@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 963b3362e8c2db245af80a4cf3f7af2c, type: 3}
   m_Name: ResourceTower
   m_EditorClassIdentifier: Assembly-CSharp::TowerData
-  displayName: Resource Tower
+  displayName: Bannana Farm
   prefab: {fileID: 9215399825038353361, guid: 3aa49dac0a4b5ec46836b06f3e538871, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
-  sellValue: 75
+  cost: 200
+  sellValue: 150
   range: 0
   fireRate: 0
   damage: 0
