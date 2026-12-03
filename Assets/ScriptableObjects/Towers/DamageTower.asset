@@ -39,10 +39,10 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
-    damageBonus: 2
-    rangeBonus: 0.3
-    fireRateBonus: 1
+    upgradeCost: 300
+    damageBonus: 3
+    rangeBonus: 4
+    fireRateBonus: 0.5
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
