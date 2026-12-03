@@ -15,15 +15,15 @@ MonoBehaviour:
   displayName: Glue Gunner
   prefab: {fileID: 9215399825038353361, guid: 6ba284bec90484e47a36039b5a2e8b44, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 200
-  sellValue: 150
+  cost: 100
+  sellValue: 75
   range: 4
   fireRate: 2
-  damage: 0
+  damage: 1
   projectileSpeed: 10
-  targetMode: 0
+  targetMode: 2
   effectType: 1
-  slowMultiplier: 0.5
+  slowMultiplier: 0.33
   slowDuration: 4
   poisonDamagePerTick: 2
   poisonDuration: 4

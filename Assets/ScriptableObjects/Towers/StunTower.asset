@@ -15,11 +15,11 @@ MonoBehaviour:
   displayName: Ice Monkey
   prefab: {fileID: 9215399825038353361, guid: 8a0ac755d0038ce409be2e6e979a1bbe, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 200
-  sellValue: 150
+  cost: 150
+  sellValue: 100
   range: 4
-  fireRate: 1.5
-  damage: 0
+  fireRate: 0.9
+  damage: 1
   projectileSpeed: 10
   targetMode: 0
   effectType: 4
