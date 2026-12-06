@@ -1,0 +1,6 @@
+made poison higher damage but less long lasting
+Sniper does almost one hit weak enemies
+resource tower debuffed by /5
+
+added level3-10 for sniper poison slow stun resource burn splash
+upgrades are going to be ~30-50& increase for single target towers and <%40 for aoe

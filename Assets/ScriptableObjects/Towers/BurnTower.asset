@@ -39,12 +39,156 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 400
+    upgradeCost: 200
     damageBonus: 0
-    rangeBonus: 2
+    rangeBonus: 0.25
     fireRateBonus: 0.5
     splashDamageBonus: 3
-    splashRadiusBonus: 0.3
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 3
+    upgradeCost: 300
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 4
+    upgradeCost: 400
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 5
+    upgradeCost: 500
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 6
+    upgradeCost: 600
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 7
+    upgradeCost: 700
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 8
+    upgradeCost: 800
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 9
+    upgradeCost: 900
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 1
+    burnDurationBonus: 1
+    burnTickRateMultiplier: 0.1
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 10
+    upgradeCost: 1000
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 5
+    splashRadiusBonus: 0.25
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
