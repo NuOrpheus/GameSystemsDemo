@@ -36,7 +36,7 @@ MonoBehaviour:
   burnDuration: 2
   burnTickRate: 0.5
   resourceGain: 1
-  resourceInterval: 2.5
+  resourceInterval: 2
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 200
