@@ -5,6 +5,8 @@ public class CameraShake : MonoBehaviour
 {
     public static CameraShake Instance { get; private set; }
 
+    private Vector3 originalPosition;
+
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -14,6 +16,7 @@ public class CameraShake : MonoBehaviour
         }
 
         Instance = this;
+        originalPosition = transform.localPosition;
     }
 
     public void Shake(
@@ -22,6 +25,7 @@ public class CameraShake : MonoBehaviour
         int vibrato = 15)
     {
         transform.DOKill();
+        transform.localPosition = originalPosition;
 
         transform.DOShakePosition(
             duration,
